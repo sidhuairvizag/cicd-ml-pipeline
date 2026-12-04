@@ -9,7 +9,7 @@ This repository contains a Continuous Integration pipeline for an ML sentiment a
 cicd-ml-pipeline/
 ├── data/
 │   ├── reviews.csv
-│   └── reviews_fail.csv          (optional, for testing the fail case)
+│   └── reviews_fail.csv         
 ├── .github/
 │   └── workflows/
 │       └── main.yml
