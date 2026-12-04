@@ -3,9 +3,9 @@
 This repository contains a Continuous Integration pipeline for an ML sentiment analysis model using GitHub Actions and MLflow.
 
 ---
-
-```text
 ## Project Structure
+```text
+
 cicd-ml-pipeline/
 ├── data/
 │   ├── reviews.csv
