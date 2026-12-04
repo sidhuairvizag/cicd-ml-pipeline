@@ -46,7 +46,8 @@ The training script fails the pipeline if model accuracy falls below 0.60.
 ## Author
 
 GitHub: https://github.com/sidhuairvizag
-Repo: https://github.com/sidhuairvizag/supermarket-retail-sales-analysis-sql-powerbi
+
+Repo: https://github.com/sidhuairvizag/cicd-ml-pipeline
 
 
 
